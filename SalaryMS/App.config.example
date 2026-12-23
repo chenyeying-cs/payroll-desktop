@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  数据库连接配置模板。
+  使用方式：复制本文件为同目录下的 App.config，把 YOUR_PASSWORD 改成
+  本机 MySQL 的密码后再编译运行。App.config 已被 .gitignore 排除，
+  不会把真实口令提交到版本库。
+-->
+<configuration>
+  <connectionStrings>
+    <add name="SalaryMS"
+         connectionString="server=localhost;port=3306;database=salary_ms;user=root;password=YOUR_PASSWORD;charset=utf8mb4;SslMode=None;AllowUserVariables=true;ConnectionTimeout=8;"
+         providerName="MySqlConnector" />
+  </connectionStrings>
+</configuration>
